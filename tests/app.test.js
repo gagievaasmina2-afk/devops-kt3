@@ -5,7 +5,7 @@ describe('Endpoints test', () => {
   test('GET / should return "КТ3 App"', async () => {
     const res = await request(app).get('/');
     expect(res.statusCode).toBe(200);
-    expect(res.text).toBe('КТ3 App');
+    expect(res.text).toBe('Broken App');
   });
 
   test('GET /health should return JSON { status: "ok" }', async () => {
